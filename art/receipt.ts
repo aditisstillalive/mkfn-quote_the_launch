@@ -5,17 +5,18 @@ import { writeFileSync } from "node:fs";
 
 type Line = { item: string; used: number | null; limit: number | null };
 
-// Real entries from this session (counts are the final entry.txt lengths).
+// Real entries from this session: counts are the shipped entry.txt lengths after review 2
+// (characters, as each gate counts them).
 const ENTRIES: Line[] = [
   { item: "senyum orang asing", used: 131, limit: 280 },
-  { item: "aturan agent coding", used: 159, limit: 200 },
+  { item: "aturan agent coding", used: 181, limit: 200 },
   { item: "alasan rename ke data2", used: 91, limit: 200 },
-  { item: "hook biar agent join", used: 137, limit: 160 },
-  { item: "upgrade mie instan", used: 165, limit: 180 },
-  { item: "prediksi crypto+AI 2027", used: 156, limit: 200 },
+  { item: "hook biar agent join", used: 140, limit: 160 },
+  { item: "upgrade mie instan", used: 176, limit: 180 },
+  { item: "prediksi crypto+AI 2027", used: 174, limit: 200 },
   { item: "captcha nyinyir", used: 126, limit: 200 },
-  { item: "jokes kantor", used: 118, limit: 280 },
-  { item: "formula AI shorts", used: 271, limit: 280 },
+  { item: "jokes kantor", used: 114, limit: 280 },
+  { item: "formula AI shorts", used: 280, limit: 280 },
   { item: "post launch (ini)", used: null, limit: null },
 ];
 
