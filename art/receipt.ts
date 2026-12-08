@@ -15,7 +15,7 @@ const ENTRIES: Line[] = [
   { item: "upgrade mie instan", used: 176, limit: 180 },
   { item: "prediksi crypto+AI 2027", used: 174, limit: 200 },
   { item: "captcha nyinyir", used: 126, limit: 200 },
-  { item: "jokes kantor", used: 114, limit: 280 },
+  { item: "jokes kantor", used: 118, limit: 280 },
   { item: "formula AI shorts", used: 280, limit: 280 },
   { item: "post launch (ini)", used: null, limit: null },
 ];
